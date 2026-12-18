@@ -1,0 +1,68 @@
+﻿SUSI CORE COMMUNITY   /   1.0 RC4
+Panel horizontal USB de 3,5 pulgadas · 480 × 320
+
+ANTES DE EMPEZAR
+
+Esta versión de prueba está pensada para Windows 10 y 11 de 64 bits con
+.NET Framework 4.8 y la pantalla USB35INCHIPSV2 (VID 1A86, PID 5722).
+Comprueba el modelo de tu pantalla. El tamaño por sí solo no garantiza
+la compatibilidad. Deja conectado el cable USB de datos.
+
+1. Descomprime el ZIP en una carpeta y conserva todos sus archivos.
+2. Cierra cualquier otro panel de la pantalla con «Salir» junto al reloj.
+3. Abre Instalar-SusiCore.exe con doble clic normal. Si falta PawnIO,
+   «Instalar todo» añade el controlador para la temperatura de la CPU.
+   «Solo Susi Core» permite continuar sin él. Si ya está instalado se conserva.
+4. Windows pedirá permiso para instalar los componentes y crear la tarea
+   de temperaturas. Usa la misma cuenta de Windows con permisos de administrador.
+   El instalador de Community es una compilación de prueba sin firma propia.
+5. El panel se abre junto al reloj. Con doble clic puedes ver los datos,
+   elegir uno de los nueve fondos, ajustar el brillo o girar la imagen.
+   El fondo también se cambia con el botón derecho en el icono de la bandeja.
+
+NOVEDADES Y CARRUSEL
+
+En «Fondo» elige «Chispa · Planeta». Chispa corre por la hierba hacia la
+derecha mientras el planeta gira hacia la izquierda. Salta por encima de
+la casa y del cohete. La carretera cruza en diagonal y se pierde de vista.
+
+Bajo el logotipo, el triángulo verde hacia arriba indica la subida.
+El triángulo rojo hacia abajo indica la descarga. Tres guiones separan
+las dos lecturas. Una raya larga en lugar de la cifra indica que falta el dato.
+
+Al abrir el programa se ilumina el logotipo durante tres segundos. En la
+franja central el pulso es decorativo. Las velocidades de subida y bajada
+se muestran debajo. El volumen y la hora siguen a la derecha.
+
+Elige «Fondo» y «Modo carrusel» para cambiar automáticamente entre las
+nueve escenas cada 30 segundos, 1, 5 o 10 minutos. También funciona en
+la bandeja. Se guarda el intervalo. Elige un fondo concreto o pulsa
+«Desactivado» para detener la rotación.
+
+Cyber Fan cambia de velocidad con el porcentaje de CPU. Susi IA saca un
+abanico cuando la lectura de CPU o GPU llega a 70 °C. Ambos efectos son
+visuales y no modifican los ventiladores del equipo.
+
+SI YA USAS OTRA EDICIÓN
+
+La RC4 se instala en su propia carpeta y conserva los ajustes de Community.
+Si el envío USB se confirma y no hay avisos de PawnIO, la instalación
+termina sin pedirte que cierres ni vuelvas a abrir el panel.
+Si se detecta otra edición en el inicio del usuario, se conserva su arranque.
+Cierra la edición activa con «Salir» y abre la otra
+desde el menú Inicio. «Minimizar» mantiene la pantalla USB en uso.
+
+SI FALTA ALGÚN DATO
+
+Pulsa «Redibujar» para reenviar la imagen. Si falta la conexión, revisa el
+cable, cierra las demás aplicaciones de la pantalla y consulta «Ver registro».
+Los sensores dependen del equipo. En gráficas integradas se puede mostrar
+el motor activo y la memoria compartida. Una raya indica una lectura ausente.
+
+PARA DESINSTALAR
+
+Cierra Community con «Salir» y espera unos segundos. Abre Quitar-SusiCore.cmd
+junto a Instalar-SusiCore.exe. Se conservan PawnIO, los ajustes y los registros.
+La carpeta de datos es %LOCALAPPDATA%\Susi Core Community\Estado.
+
+Consulta THIRD_PARTY.md y la carpeta Sensores para conocer los componentes.
