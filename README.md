@@ -8,6 +8,8 @@
 
 *Demostración de 45 segundos con datos de ejemplo. La pantalla funciona en horizontal a 480 × 320 píxeles.*
 
+**[💙 Yosinmas Labs en Ko-fi](https://ko-fi.com/yosinmaslabs)** · Susi Core Community es gratis. Las aportaciones son voluntarias y ayudan a probar más pantallas USB.
+
 ## Comprueba tu pantalla
 
 | Requisito | Compatibilidad prevista |
